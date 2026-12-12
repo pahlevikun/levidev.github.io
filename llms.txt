@@ -41,7 +41,7 @@ We build the product, and the tools that build it.
 - [Evidence-first App Builder](https://levidev.studio/tools/evidence-first-app-builder/): Plan an app stage by stage, with docs and design before code. A checklist tick needs proof, not an agent's word.
   - Source: https://github.com/pahlevikun/evidence-first-app-builder
   - Install: `npx skills add pahlevikun/evidence-first-app-builder`
-- [Tabshelf](https://levidev.studio/tools/tabshelf/): Save every open tab on this device and restore it later. It does not sync, sell data, or read page content.
+- [Stowly](https://levidev.studio/tools/tabshelf/): Save tab sessions locally and resurface links that matter. No account, no data sale, no passive scraping, no network AI.
   - Source: https://github.com/pahlevikun/tabshelf
 
 ## Contact
