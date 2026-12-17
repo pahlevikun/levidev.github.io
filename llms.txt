@@ -42,7 +42,9 @@ We build the product, and the tools that build it.
   - Source: https://github.com/pahlevikun/evidence-first-app-builder
   - Install: `npx skills add pahlevikun/evidence-first-app-builder`
 - [Stowly](https://levidev.studio/tools/tabshelf/): Save tab sessions locally and resurface links that matter. No account, no data sale, no passive scraping, no network AI.
-  - Source: https://github.com/pahlevikun/tabshelf
+  - Source: https://chromewebstore.google.com/detail/obpjghaefgbljgbmenmbgpeedhfjfnom
+- [Proofmint](https://levidev.studio/tools/proofmint/): Capture, redact, and export clean evidence on this device. No account, no upload to us, no telemetry.
+  - Source: https://levidev.studio/tools/proofmint/
 
 ## Contact
 - Email: hello@levidev.studio
