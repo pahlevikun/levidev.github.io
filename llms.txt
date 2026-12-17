@@ -45,6 +45,8 @@ We build the product, and the tools that build it.
   - Source: https://chromewebstore.google.com/detail/obpjghaefgbljgbmenmbgpeedhfjfnom
 - [Proofmint](https://levidev.studio/tools/proofmint/): Capture, redact, and export clean evidence on this device. No account, no upload to us, no telemetry.
   - Source: https://levidev.studio/tools/proofmint/
+- [Kliping](https://levidev.studio/tools/kliping/): Save links from any app, sorted on your phone. No account, no server, no tracking.
+  - Source: https://levidev.studio/tools/kliping/
 
 ## Contact
 - Email: hello@levidev.studio
