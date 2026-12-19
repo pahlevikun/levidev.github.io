@@ -24,7 +24,7 @@ We build the product, and the tools that build it.
   - Source: https://github.com/pahlevikun/applydiff
 - [mdz](https://levidev.studio/tools/mdz/): Turn a web page into Markdown. Fetching a page and keeping the result local are different steps. Check the repository for network behavior.
   - Source: https://github.com/pahlevikun/mdz
-- [Sorot](https://levidev.studio/tools/sorot/): Open text tools at your cursor on Mac. Check the repository for what stays on the Mac in the current build.
+- [Sorot](https://levidev.studio/apps/sorot/): Open text tools at your cursor on Mac. Check the repository for what stays on the Mac in the current build.
   - Source: https://github.com/pahlevikun/sorot
 - [Logo Kit SVG](https://levidev.studio/tools/logo-kit-svg/): Create four SVG logo files from your repo's colors. It does not invent a palette when the repo already has one.
   - Source: https://github.com/pahlevikun/logo-kit-svg
@@ -47,6 +47,19 @@ We build the product, and the tools that build it.
   - Source: https://levidev.studio/tools/proofmint/
 - [Kliping](https://levidev.studio/tools/kliping/): Save links from any app, sorted on your phone. No account, no server, no tracking.
   - Source: https://levidev.studio/tools/kliping/
+
+## Apps
+- [Eave](https://levidev.studio/apps/eave/): Your local scripts, living in the menu bar.
+  - Source: https://github.com/pahlevikun/eave
+- [Feel Close](https://levidev.studio/apps/feel-close/): Their smile, kept close all day.
+- [Gym Super](https://levidev.studio/apps/gym-super/): Calisthenics, meals, calorie tracking.
+- [KertaScan](https://levidev.studio/apps/kertascan/): Scan a page, straighten it, export it. Done on the device.
+- [Nemurin](https://levidev.studio/apps/nemurin/): Sleep sounds that play all night.
+- [Ramu](https://levidev.studio/apps/ramu/): Analog film editor, mixed on your device.
+- [Rona](https://levidev.studio/apps/rona/): An analog film camera that makes you wait.
+- [Shotframe](https://levidev.studio/apps/shotframe/): Code cards and store screenshots.
+- [Tidepost](https://levidev.studio/apps/tidepost/): A cozy postal game about a cat and a boat.
+- [Wellness Log](https://levidev.studio/apps/wellness-log/): Your health log, in one place.
 
 ## Contact
 - Email: hello@levidev.studio
