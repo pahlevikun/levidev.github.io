@@ -51,19 +51,28 @@ We build the product, and the tools that build it.
   - Source: https://levidev.studio/tools/proofmint/
 - [Kliping](https://levidev.studio/tools/kliping/): Save links from any app, sorted on your phone. No account, no server, no tracking.
   - Source: https://levidev.studio/tools/kliping/
+- [Eave](https://levidev.studio/apps/eave/): Your local scripts, living in the menu bar. It does not sandbox your scripts. A plugin you install runs with your user permissions, so install scripts you trust.
+  - Source: https://levidev.studio/apps/eave/
+- [Feel Close](https://levidev.studio/apps/feel-close/): Their smile, kept close all day. It is not a social network: nothing is shared publicly and there is no feed of other families.
+  - Source: https://levidev.studio/apps/feel-close/
+- [Gym Super](https://levidev.studio/apps/gym-super/): Calisthenics, meals, calorie tracking. It is not medical or dietary advice. It is a training log with structure.
+  - Source: https://levidev.studio/apps/gym-super/
+- [KertaScan](https://levidev.studio/apps/kertascan/): Scan a page, straighten it, export it. Done on the device. It is not a cloud scanner: there is no sync service and no web version.
+  - Source: https://levidev.studio/apps/kertascan/
+- [Nemurin](https://levidev.studio/apps/nemurin/): Sleep sounds that play all night. It is not a streaming service: no endless catalog and no account-backed library.
+  - Source: https://levidev.studio/apps/nemurin/
+- [Ramu](https://levidev.studio/apps/ramu/): Analog film editor, mixed on your device. It is not a cloud editor: there is no sync, no web version, and no shared library across devices.
+  - Source: https://levidev.studio/apps/ramu/
+- [Rona](https://levidev.studio/apps/rona/): An analog film camera that makes you wait. It is not a burst shooter or a pro manual camera. It is deliberately slow.
+  - Source: https://levidev.studio/apps/rona/
+- [Shotframe](https://levidev.studio/apps/shotframe/): Code cards and store screenshots. It is not a general-purpose image editor. It frames code and screenshots, nothing else.
+  - Source: https://levidev.studio/apps/shotframe/
+- [Tidepost](https://levidev.studio/apps/tidepost/): A cozy postal game about a cat and a boat. It is not a live-service game: no daily grind, no ads, no dark patterns.
+  - Source: https://levidev.studio/apps/tidepost/
+- [Wellness Log](https://levidev.studio/apps/wellness-log/): Your health log, in one place. It is not a medical device and does not give medical advice, diagnosis, or treatment.
+  - Source: https://levidev.studio/apps/wellness-log/
 
 ## Apps
-- [Eave](https://levidev.studio/apps/eave/): Your local scripts, living in the menu bar.
-  - Source: https://github.com/pahlevikun/eave
-- [Feel Close](https://levidev.studio/apps/feel-close/): Their smile, kept close all day.
-- [Gym Super](https://levidev.studio/apps/gym-super/): Calisthenics, meals, calorie tracking.
-- [KertaScan](https://levidev.studio/apps/kertascan/): Scan a page, straighten it, export it. Done on the device.
-- [Nemurin](https://levidev.studio/apps/nemurin/): Sleep sounds that play all night.
-- [Ramu](https://levidev.studio/apps/ramu/): Analog film editor, mixed on your device.
-- [Rona](https://levidev.studio/apps/rona/): An analog film camera that makes you wait.
-- [Shotframe](https://levidev.studio/apps/shotframe/): Code cards and store screenshots.
-- [Tidepost](https://levidev.studio/apps/tidepost/): A cozy postal game about a cat and a boat.
-- [Wellness Log](https://levidev.studio/apps/wellness-log/): Your health log, in one place.
 
 ## Contact
 - Email: hello@levidev.studio
