@@ -161,6 +161,326 @@
 <priority>1</priority>
 </url>
 <url>
+<loc>https://levidev.studio/apps/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/apps/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/apps/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/apps/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/apps/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/apps/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/apps/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/apps/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/apps/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/apps/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/apps/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/apps/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/id/apps/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/apps/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/apps/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/apps/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/apps/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/apps/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/apps/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/apps/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/apps/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/apps/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/apps/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/apps/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/ja/apps/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/apps/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/apps/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/apps/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/apps/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/apps/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/apps/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/apps/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/apps/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/apps/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/apps/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/apps/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/ko/apps/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/apps/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/apps/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/apps/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/apps/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/apps/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/apps/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/apps/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/apps/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/apps/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/apps/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/apps/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/zh-cn/apps/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/apps/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/apps/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/apps/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/apps/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/apps/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/apps/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/apps/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/apps/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/apps/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/apps/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/apps/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/ar/apps/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/apps/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/apps/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/apps/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/apps/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/apps/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/apps/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/apps/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/apps/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/apps/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/apps/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/apps/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/es/apps/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/apps/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/apps/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/apps/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/apps/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/apps/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/apps/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/apps/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/apps/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/apps/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/apps/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/apps/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/pt-pt/apps/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/apps/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/apps/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/apps/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/apps/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/apps/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/apps/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/apps/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/apps/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/apps/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/apps/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/apps/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/fr/apps/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/apps/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/apps/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/apps/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/apps/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/apps/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/apps/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/apps/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/apps/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/apps/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/apps/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/apps/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/de/apps/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/apps/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/apps/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/apps/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/apps/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/apps/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/apps/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/apps/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/apps/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/apps/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/apps/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/apps/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/tools/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/tools/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/tools/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/tools/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/tools/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/tools/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/tools/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/tools/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/tools/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/tools/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/tools/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/tools/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/id/tools/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/tools/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/tools/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/tools/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/tools/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/tools/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/tools/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/tools/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/tools/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/tools/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/tools/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/tools/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/ja/tools/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/tools/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/tools/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/tools/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/tools/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/tools/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/tools/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/tools/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/tools/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/tools/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/tools/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/tools/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/ko/tools/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/tools/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/tools/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/tools/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/tools/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/tools/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/tools/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/tools/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/tools/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/tools/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/tools/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/tools/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/zh-cn/tools/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/tools/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/tools/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/tools/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/tools/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/tools/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/tools/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/tools/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/tools/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/tools/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/tools/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/tools/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/ar/tools/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/tools/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/tools/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/tools/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/tools/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/tools/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/tools/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/tools/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/tools/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/tools/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/tools/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/tools/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/es/tools/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/tools/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/tools/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/tools/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/tools/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/tools/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/tools/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/tools/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/tools/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/tools/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/tools/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/tools/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/pt-pt/tools/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/tools/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/tools/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/tools/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/tools/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/tools/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/tools/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/tools/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/tools/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/tools/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/tools/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/tools/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/fr/tools/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/tools/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/tools/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/tools/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/tools/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/tools/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/tools/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/tools/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/tools/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/tools/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/tools/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/tools/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://levidev.studio/de/tools/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/tools/" />
+<xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/tools/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://levidev.studio/ja/tools/" />
+<xhtml:link rel="alternate" hreflang="ko" href="https://levidev.studio/ko/tools/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://levidev.studio/zh-cn/tools/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://levidev.studio/ar/tools/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://levidev.studio/es/tools/" />
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://levidev.studio/pt-pt/tools/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://levidev.studio/fr/tools/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://levidev.studio/de/tools/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://levidev.studio/tools/" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
 <loc>https://levidev.studio/tools/tabshelf/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://levidev.studio/tools/tabshelf/" />
 <xhtml:link rel="alternate" hreflang="id" href="https://levidev.studio/id/tools/tabshelf/" />
