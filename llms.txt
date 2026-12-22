@@ -18,7 +18,7 @@ We build the product, and the tools that build it.
 
 ## Indexes
 - [Apps](https://levidev.studio/apps/): every consumer app, with privacy, terms, and support pages
-- [Skills and tools](https://levidev.studio/tools/): open-source agent skills, extensions, and CLI tools
+- [Skills and tools](https://levidev.studio/tools/): agent skills, extensions, and CLI tools
 
 ## Tools
 - [Levistack](https://levidev.studio/tools/levistack/): Guide a coding agent through a checked workflow. It does not mark a step done without a check.
