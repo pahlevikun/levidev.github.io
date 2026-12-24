@@ -59,7 +59,8 @@ We build the product, and the tools that build it.
 - [Shotframe](https://levidev.studio/apps/shotframe/): Code cards and store screenshots. It is not a general-purpose image editor. It frames code and screenshots, nothing else.
 - [Tidepost](https://levidev.studio/apps/tidepost/): A cozy postal game about a cat and a boat. It is not a live-service game: no daily grind, no ads, no dark patterns.
 - [Wellness Log](https://levidev.studio/apps/wellness-log/): Your health log, in one place. It is not a medical device and does not give medical advice, diagnosis, or treatment.
-- [Lekuk](https://levidev.studio/tools/lekuk/): A geometric sans serif drawn from code. It has no letters for Central and Eastern European languages.
+- [Lekuk](https://levidev.studio/tools/lekuk/): A geometric sans serif drawn from code. Free for noncommercial use. Commercial use needs a licence from Levidev Studio.
+  - Source: https://github.com/pahlevikun/lekuk
 
 ## Apps
 
