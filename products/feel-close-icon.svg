@@ -1,15 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="feel-close icon">
-  <rect x="24" y="24" width="464" height="464" rx="104" fill="#14110d" stroke="#2f2a21" stroke-width="6"/>
-  <g transform="translate(106 106) scale(0.586)">
-<defs><linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E76E93"/><stop offset="1" stop-color="#8C1040"/></linearGradient></defs>
-<path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#plate)"/>
-<g transform="translate(-60.7 -53.3) scale(1.237)"><g fill="#FDF6EC">
-<ellipse cx="256" cy="194" rx="40" ry="56" transform="rotate(0 256 194)"/>
-<ellipse cx="317" cy="238" rx="40" ry="56" transform="rotate(72 317 238)"/>
-<ellipse cx="294" cy="310" rx="40" ry="56" transform="rotate(144 294 310)"/>
-<ellipse cx="218" cy="310" rx="40" ry="56" transform="rotate(216 218 310)"/>
-<ellipse cx="195" cy="238" rx="40" ry="56" transform="rotate(288 195 238)"/>
-<circle cx="256" cy="258" r="34" fill="#FBD0DC"/>
-</g></g>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Feel Close"><g transform="scale(2.56)"><defs><linearGradient id="bg" x2=".75" y2="1"><stop stop-color="#fd9eaa"/><stop offset="1" stop-color="#b52158"/></linearGradient><clipPath id="mask"><rect width="200" height="200" rx="46"/></clipPath></defs><g clip-path="url(#mask)"><rect width="200" height="200" fill="url(#bg)"/><path fill="#992648" d="M20 83L100 21L180 83V160H20Z"/><g class="float"><g transform="translate(-20 -24) scale(1.2)"><g transform="translate(51 51) scale(.49)"><path fill="#ffe2a7" d="M100 161C77 144 32 113 32 74C32 34 78 24 100 56C122 24 168 34 168 74C168 113 123 144 100 161"/></g></g></g><path fill="#fff6da" d="M20 81L100 132L180 81V152Q180 172 160 172H40Q20 172 20 152Z"/><path fill="#ffc9d6" d="M20 165L100 113L180 165Z"/></g></g></svg>
