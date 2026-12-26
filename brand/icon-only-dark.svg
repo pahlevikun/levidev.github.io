@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-label="Levidev Studio icon">
-  <rect width="512" height="512" fill="#14110d"/>
-  <g transform="translate(144.37 102.28) scale(1.220000) translate(-50 -162)">
-    <rect class="bar-a" fill="#B2A994" x="50" y="162" width="24" height="232" rx="12"/>
-    <rect class="bar-b" fill="#B2A994" x="84" y="180" width="24" height="234" rx="12"/>
-    <path class="rose-a" fill="#98585C" d="M115 352 L177 316 L199 327 L115 375 Z"/>
-    <path class="rose-b" fill="#98585C" d="M115 390 L212 335 L233 347 L136 402 Z"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Levidev Studio Berlapis"><defs><linearGradient id="plate" x2=".75" y2="1"><stop stop-color="#864e51" /><stop offset="1" stop-color="#3c2625" /></linearGradient></defs><rect x="0" y="0" width="512" height="512" rx="118" fill="url(#plate)" /><g transform="translate(256 256) scale(1.46) translate(-141.5 -288)"><g transform="translate(0 7)" opacity=".34"><g fill="#0a0908"><rect x="44" y="162" width="34" height="232" rx="17.0" /><rect x="86" y="180" width="34" height="234" rx="17.0" /></g><g fill="#0a0908" stroke="#0a0908" stroke-width="3" stroke-linejoin="round"><path d="M128 352 L182 320 L202 331 L128 374 Z" /><path d="M128 390 L218 338 L239 350 L149 402 Z" /></g></g><g class="pillars" fill="#dfd4be"><rect x="44" y="162" width="34" height="232" rx="17.0" /><rect x="86" y="180" width="34" height="234" rx="17.0" /></g><g class="arms" fill="#d79b9d" stroke="#d79b9d" stroke-width="3" stroke-linejoin="round"><path d="M128 352 L182 320 L202 331 L128 374 Z" /><path d="M128 390 L218 338 L239 350 L149 402 Z" /></g></g></svg>
